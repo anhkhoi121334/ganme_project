@@ -1,0 +1,42 @@
+# Ignore all files by default
+*
+
+# But track all directories
+!*/
+
+# Track C# scripts
+!*.cs
+!*.meta
+
+# Track Unity scene/prefab files
+!*.unity
+!*.prefab
+!*.asset
+!*.anim
+
+# Track configuration files
+!*.json
+!*.yaml
+!*.txt
+!*.md
+!.gitignore
+!.gitattributes
+
+# Ignore common folders
+/**/[Ll]ibrary/
+/**/[Tt]emp/
+/**/[Oo]bj/
+/**/[Bb]uild/
+/**/[Bb]uilds/
+/**/[Ll]ogs/
+/**/[Uu]ser[Ss]ettings/
+
+# IDE
+.vscode/
+.idea/
+*.sln
+*.csproj
+
+# OS
+.DS_Store
+Thumbs.db
